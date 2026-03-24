@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346686123647",
+    "project_id": "levelup-b1b2c",
+    "storage_bucket": "levelup-b1b2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346686123647:android:eb0083ad32aab51c25d94a",
+        "android_client_info": {
+          "package_name": "com.example.level_up"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMy2fYVOsb9p4n69eGOE_ssSNZGBs0Btg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
